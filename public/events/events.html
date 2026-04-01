@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Events</title>
+  <link rel="stylesheet" href="events.css">
+</head>
+<body>
+
+<section id="events">
+  <h2 class="heading">Our Journey & Events</h2>
+
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal hidden">
+  <div class="modal-overlay" onclick="closeModal()"></div>
+
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="modalTitle"></h2>
+      <button onclick="closeModal()">✖</button>
+    </div>
+
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="events.js"></script>
+</body>
+</html>
